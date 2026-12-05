@@ -25,6 +25,10 @@ The low tariff runs every night from 22:00 to 06:00 and all weekend, from Friday
 3. You can pay from a prepaid balance or by card. Card payments have a minimum. Anything above the job price stays in your balance.
 <!-- /catalog:notes -->
 
+<!-- catalog:continue -->
+On your delivered website, click Continue and tell us what to change. We attach the files for you.
+<!-- /catalog:continue -->
+
 ## Beta and service information
 
 Buyers and sellers can request a beta invitation by email at hello@offpeakwork.com.
