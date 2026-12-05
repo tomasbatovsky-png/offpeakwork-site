@@ -1,0 +1,29 @@
+# Offpeak
+
+Send a small digital job and get checked files back. Sellers run the Offpeak agent on their own computers, using their own tools in an isolated workspace. The result is checked against your brief, by a different model when one is available. We scan outgoing text files for exposed access keys. We e-mail you a link to download the finished files. Use the same e-mail to report a problem.
+
+## Tariffs
+
+The low tariff runs every night from 22:00 to 06:00 and all weekend, from Friday 18:00 to Monday 06:00. Express scheduling is available on request. You pay for the result. The job price is capped at our estimated cost of using AI for the same work.
+
+| Task | Typical size | Weekend estimate | Express estimate |
+|---|---|---:|---:|
+| Translation | 1 page | ≈ €0.06 | ≈ €0.06 |
+| Translation | 10 pages | ≈ €0.07 | ≈ €0.07 |
+| Product descriptions | 50 items | ≈ €0.07 | ≈ €0.07 |
+| CSV cleanup | 1 MB file | ≈ €0.40 | ≈ €0.60 |
+| Small script with tests | 1 script | ≈ €0.10 | ≈ €0.10 |
+| Research brief with sources | 1 to 2 pages | ≈ €0.10 | ≈ €0.12 |
+
+1. For these estimates, each file-based job has a 100-byte brief. We use 2 kB per translation page, 0.4 kB per product and 1 MB for the CSV. The script and research briefs use 1 kB and 2 kB respectively. You see the exact price before you pay.
+2. For express, we multiply the weekend price by 1.5, round to the nearest cent and apply the same cap. That is why some examples have the same price in both columns.
+3. You can pay from a prepaid balance or by card. Card payments have a minimum. Anything above the job price stays in your balance.
+
+## Beta and service information
+
+Buyers and sellers can request a beta invitation by email at hello@offpeakwork.com.
+
+- English service description, rate card and FAQ: https://offpeakwork.com/
+- Slovak service description, rate card and FAQ: https://offpeakwork.com/sk/
+- English terms: https://offpeakwork.com/terms.html
+- Slovak terms: https://offpeakwork.com/sk/terms.html

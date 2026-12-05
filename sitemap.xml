@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://offpeakwork.com/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://offpeakwork.com/"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://offpeakwork.com/sk/"/>
+  </url>
+  <url>
+    <loc>https://offpeakwork.com/sk/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://offpeakwork.com/"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://offpeakwork.com/sk/"/>
+  </url>
+  <url>
+    <loc>https://offpeakwork.com/terms.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://offpeakwork.com/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://offpeakwork.com/sk/terms.html"/>
+  </url>
+  <url>
+    <loc>https://offpeakwork.com/sk/terms.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://offpeakwork.com/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="sk" href="https://offpeakwork.com/sk/terms.html"/>
+  </url>
+</urlset>
