@@ -6,18 +6,24 @@ Send a small digital job and get checked files back. Sellers run the Offpeak age
 
 The low tariff runs every night from 22:00 to 06:00 and all weekend, from Friday 18:00 to Monday 06:00. Express scheduling is available on request. You pay for the result. The job price is capped at our estimated cost of using AI for the same work.
 
-| Task | Typical size | Weekend estimate | Express estimate |
-|---|---|---:|---:|
-| Translation | 1 page | ≈ €0.06 | ≈ €0.06 |
-| Translation | 10 pages | ≈ €0.07 | ≈ €0.07 |
-| Product descriptions | 50 items | ≈ €0.07 | ≈ €0.07 |
-| CSV cleanup | 1 MB file | ≈ €0.40 | ≈ €0.60 |
-| Small script with tests | 1 script | ≈ €0.10 | ≈ €0.10 |
-| Research brief with sources | 1 to 2 pages | ≈ €0.10 | ≈ €0.12 |
+<!-- catalog:pricing -->
+- One-page website (1 page, 5 sections) — weekend ≈ €2.08, express ≈ €3.12.
+- Website change (1 round of page edits) — weekend ≈ €1.07, express ≈ €1.61.
+- Small web app (1 form, 1 calculation) — weekend ≈ €2.57, express ≈ €3.86.
+- Website copy (5 page sections) — weekend ≈ €0.42, express ≈ €0.63.
+- Product descriptions (10 products) — weekend ≈ €0.58, express ≈ €0.87.
+- Translation (1 page of text) — weekend ≈ €0.80, express ≈ €1.20.
+- Document summary (1 document, 5 points) — weekend ≈ €0.76, express ≈ €1.14.
+- Spreadsheet cleanup (1 table, 200 rows) — weekend ≈ €0.62, express ≈ €0.93.
+- CV and cover letter (1 CV, 1 letter) — weekend ≈ €0.62, express ≈ €0.93.
+- Comparison research (3 offers, 1 table) — weekend ≈ €2.38, express ≈ €3.57.
+<!-- /catalog:pricing -->
 
-1. For these estimates, each file-based job has a 100-byte brief. We use 2 kB per translation page, 0.4 kB per product and 1 MB for the CSV. The script and research briefs use 1 kB and 2 kB respectively. You see the exact price before you pay.
-2. For express, we multiply the weekend price by 1.5, round to the nearest cent and apply the same cap. That is why some examples have the same price in both columns.
+<!-- catalog:notes -->
+1. Estimates cover the typical scope shown for each task. You see the exact price before you pay.
+2. Express adds up to 50%, rounded to the nearest cent. The price is capped at our estimated API cost for the same work.
 3. You can pay from a prepaid balance or by card. Card payments have a minimum. Anything above the job price stays in your balance.
+<!-- /catalog:notes -->
 
 ## Beta and service information
 

@@ -5,13 +5,17 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light dark">
   <title>Offpeak · Malé práce mimo špičky</title>
-  <meta name="description" content="Zadajte malú digitálnu úlohu a dostanete skontrolované súbory. Odhad ceny prekladu jednej strany je 0,06 €. Cez víkend nízka sadzba, expres na požiadanie.">
+  <!-- catalog:description -->
+  <meta name="description" content="Zadajte malú digitálnu úlohu a dostanete skontrolované súbory. Preklad jednej strany stojí približne 0,80 € a jednoduchý web približne 2,08 €. Cez víkend nízka sadzba, expres na požiadanie.">
+  <!-- /catalog:description -->
   <meta name="robots" content="index, follow">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Offpeak">
   <meta property="og:locale" content="sk_SK">
   <meta property="og:title" content="Offpeak · Malé práce mimo špičky">
-  <meta property="og:description" content="Zadajte malú digitálnu úlohu a dostanete skontrolované súbory. Odhad ceny prekladu jednej strany je 0,06 €. Cez víkend nízka sadzba, expres na požiadanie.">
+  <!-- catalog:og-description -->
+  <meta property="og:description" content="Zadajte malú digitálnu úlohu a dostanete skontrolované súbory. Preklad jednej strany stojí približne 0,80 € a jednoduchý web približne 2,08 €. Cez víkend nízka sadzba, expres na požiadanie.">
+  <!-- /catalog:og-description -->
   <meta property="og:url" content="https://offpeakwork.com/sk/">
   <meta property="og:image" content="https://offpeakwork.com/offpeak.png">
   <meta property="og:image:alt" content="Offpeak a ilustračný priebeh dňa">
@@ -26,6 +30,106 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&amp;family=Public+Sans:wght@400;500;600&amp;display=swap">
   <link rel="stylesheet" href="../style.css">
+  <!-- catalog:json-ld -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "@id": "https://offpeakwork.com/sk/#service",
+    "name": "Malé práce mimo špičky",
+    "description": "Zadajte malú digitálnu úlohu a dostanete skontrolované súbory. Preklad jednej strany stojí približne 0,80 € a jednoduchý web približne 2,08 €. Cez víkend nízka sadzba, expres na požiadanie.",
+    "provider": {
+      "@id": "https://offpeakwork.com/#organization"
+    },
+    "hasOfferCatalog": {
+      "@type": "OfferCatalog",
+      "name": "Sadzobník",
+      "itemListElement": [
+        {
+          "@type": "Offer",
+          "name": "Webová stránka",
+          "description": "1 stránka, 5 sekcií",
+          "url": "https://offpeakwork.com/sk/#task-web",
+          "priceCurrency": "EUR",
+          "price": "2.08"
+        },
+        {
+          "@type": "Offer",
+          "name": "Úprava webu",
+          "description": "1 kolo úprav stránky",
+          "url": "https://offpeakwork.com/sk/#task-web-edit",
+          "priceCurrency": "EUR",
+          "price": "1.07"
+        },
+        {
+          "@type": "Offer",
+          "name": "Malá aplikácia",
+          "description": "1 formulár, 1 výpočet",
+          "url": "https://offpeakwork.com/sk/#task-tool",
+          "priceCurrency": "EUR",
+          "price": "2.57"
+        },
+        {
+          "@type": "Offer",
+          "name": "Texty na web",
+          "description": "5 sekcií stránky",
+          "url": "https://offpeakwork.com/sk/#task-copy",
+          "priceCurrency": "EUR",
+          "price": "0.42"
+        },
+        {
+          "@type": "Offer",
+          "name": "Popisy produktov",
+          "description": "10 produktov",
+          "url": "https://offpeakwork.com/sk/#task-products",
+          "priceCurrency": "EUR",
+          "price": "0.58"
+        },
+        {
+          "@type": "Offer",
+          "name": "Preklad",
+          "description": "1 strana textu",
+          "url": "https://offpeakwork.com/sk/#task-translate",
+          "priceCurrency": "EUR",
+          "price": "0.80"
+        },
+        {
+          "@type": "Offer",
+          "name": "Zhrnutie dokumentu",
+          "description": "1 dokument, 5 bodov",
+          "url": "https://offpeakwork.com/sk/#task-summary",
+          "priceCurrency": "EUR",
+          "price": "0.76"
+        },
+        {
+          "@type": "Offer",
+          "name": "Úprava tabuľky",
+          "description": "1 tabuľka, 200 riadkov",
+          "url": "https://offpeakwork.com/sk/#task-table",
+          "priceCurrency": "EUR",
+          "price": "0.62"
+        },
+        {
+          "@type": "Offer",
+          "name": "Životopis a list",
+          "description": "1 životopis, 1 list",
+          "url": "https://offpeakwork.com/sk/#task-cv",
+          "priceCurrency": "EUR",
+          "price": "0.62"
+        },
+        {
+          "@type": "Offer",
+          "name": "Porovnanie ponúk",
+          "description": "3 ponuky, 1 tabuľka",
+          "url": "https://offpeakwork.com/sk/#task-research",
+          "priceCurrency": "EUR",
+          "price": "2.38"
+        }
+      ]
+    }
+  }
+  </script>
+  <!-- /catalog:json-ld -->
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -49,149 +153,6 @@
       "publisher": {
         "@id": "https://offpeakwork.com/#organization"
       }
-    },
-    {
-      "@type": "Service",
-      "@id": "https://offpeakwork.com/sk/#service",
-      "name": "Malé práce mimo špičky",
-      "description": "Zadajte malú digitálnu úlohu a dostanete skontrolované súbory. Odhad ceny prekladu jednej strany je 0,06 €. Cez víkend nízka sadzba, expres na požiadanie.",
-      "provider": {
-        "@id": "https://offpeakwork.com/#organization"
-      },
-      "offers": [
-        {
-          "@type": "Offer",
-          "name": "Preklad (1 strana, Víkend, odhad)",
-          "url": "https://offpeakwork.com/sk/#pricing",
-          "priceSpecification": {
-            "@type": "PriceSpecification",
-            "name": "Odhad ceny úlohy",
-            "priceCurrency": "EUR",
-            "price": "0.06"
-          }
-        },
-        {
-          "@type": "Offer",
-          "name": "Preklad (1 strana, Expres, odhad)",
-          "url": "https://offpeakwork.com/sk/#pricing",
-          "priceSpecification": {
-            "@type": "PriceSpecification",
-            "name": "Odhad ceny úlohy",
-            "priceCurrency": "EUR",
-            "price": "0.06"
-          }
-        },
-        {
-          "@type": "Offer",
-          "name": "Preklad (10 strán, Víkend, odhad)",
-          "url": "https://offpeakwork.com/sk/#pricing",
-          "priceSpecification": {
-            "@type": "PriceSpecification",
-            "name": "Odhad ceny úlohy",
-            "priceCurrency": "EUR",
-            "price": "0.07"
-          }
-        },
-        {
-          "@type": "Offer",
-          "name": "Preklad (10 strán, Expres, odhad)",
-          "url": "https://offpeakwork.com/sk/#pricing",
-          "priceSpecification": {
-            "@type": "PriceSpecification",
-            "name": "Odhad ceny úlohy",
-            "priceCurrency": "EUR",
-            "price": "0.07"
-          }
-        },
-        {
-          "@type": "Offer",
-          "name": "Popisy produktov (50 položiek, Víkend, odhad)",
-          "url": "https://offpeakwork.com/sk/#pricing",
-          "priceSpecification": {
-            "@type": "PriceSpecification",
-            "name": "Odhad ceny úlohy",
-            "priceCurrency": "EUR",
-            "price": "0.07"
-          }
-        },
-        {
-          "@type": "Offer",
-          "name": "Popisy produktov (50 položiek, Expres, odhad)",
-          "url": "https://offpeakwork.com/sk/#pricing",
-          "priceSpecification": {
-            "@type": "PriceSpecification",
-            "name": "Odhad ceny úlohy",
-            "priceCurrency": "EUR",
-            "price": "0.07"
-          }
-        },
-        {
-          "@type": "Offer",
-          "name": "Čistenie CSV (súbor s veľkosťou 1 MB, Víkend, odhad)",
-          "url": "https://offpeakwork.com/sk/#pricing",
-          "priceSpecification": {
-            "@type": "PriceSpecification",
-            "name": "Odhad ceny úlohy",
-            "priceCurrency": "EUR",
-            "price": "0.40"
-          }
-        },
-        {
-          "@type": "Offer",
-          "name": "Čistenie CSV (súbor s veľkosťou 1 MB, Expres, odhad)",
-          "url": "https://offpeakwork.com/sk/#pricing",
-          "priceSpecification": {
-            "@type": "PriceSpecification",
-            "name": "Odhad ceny úlohy",
-            "priceCurrency": "EUR",
-            "price": "0.60"
-          }
-        },
-        {
-          "@type": "Offer",
-          "name": "Malý skript s testami (1 skript, Víkend, odhad)",
-          "url": "https://offpeakwork.com/sk/#pricing",
-          "priceSpecification": {
-            "@type": "PriceSpecification",
-            "name": "Odhad ceny úlohy",
-            "priceCurrency": "EUR",
-            "price": "0.10"
-          }
-        },
-        {
-          "@type": "Offer",
-          "name": "Malý skript s testami (1 skript, Expres, odhad)",
-          "url": "https://offpeakwork.com/sk/#pricing",
-          "priceSpecification": {
-            "@type": "PriceSpecification",
-            "name": "Odhad ceny úlohy",
-            "priceCurrency": "EUR",
-            "price": "0.10"
-          }
-        },
-        {
-          "@type": "Offer",
-          "name": "Rešerš so zdrojmi (1 až 2 strany, Víkend, odhad)",
-          "url": "https://offpeakwork.com/sk/#pricing",
-          "priceSpecification": {
-            "@type": "PriceSpecification",
-            "name": "Odhad ceny úlohy",
-            "priceCurrency": "EUR",
-            "price": "0.10"
-          }
-        },
-        {
-          "@type": "Offer",
-          "name": "Rešerš so zdrojmi (1 až 2 strany, Expres, odhad)",
-          "url": "https://offpeakwork.com/sk/#pricing",
-          "priceSpecification": {
-            "@type": "PriceSpecification",
-            "name": "Odhad ceny úlohy",
-            "priceCurrency": "EUR",
-            "price": "0.12"
-          }
-        }
-      ]
     },
     {
       "@type": "FAQPage",
@@ -268,7 +229,11 @@
       <div class="hero-intro">
         <h1 id="headline">Malé práce mimo špičky.</h1>
         <div class="hero-copy">
-          <p>Pošlite stranu na preklad, podklady na opisy produktov alebo súbor CSV na vyčistenie. Hotové súbory dostanete po kontrole podľa zadania. Odhad ceny prekladu jednej strany je 0,06 €.</p>
+          <p>Pošlite stranu na preklad, podklady na opisy produktov alebo súbor CSV na vyčistenie. Hotové súbory dostanete po kontrole podľa zadania.
+            <!-- catalog:hero-price -->
+            Preklad jednej strany stojí približne <data value="0.80">0,80 €</data> a jednoduchý web približne <data value="2.08">2,08 €</data>.
+            <!-- /catalog:hero-price -->
+          </p>
           <div class="actions">
             <a class="button" href="mailto:hello@offpeakwork.com?subject=Offpeak%20beta%20-%20zadanie%20%C3%BAlohy">Zadať úlohu v bete <span class="arrow" aria-hidden="true">→</span></a>
             <a class="text-link" href="#pricing">Pozrieť sadzobník</a>
@@ -294,64 +259,194 @@
       </figure>
     </section>
     <section class="section" id="pricing" aria-labelledby="rate-title">
+      <!-- catalog:pricing -->
       <div class="section-heading">
         <h2 id="rate-title">Sadzobník</h2>
-        <p>Platíte za výsledok. Cena úlohy neprekročí náš odhad nákladov na priame využitie AI pri rovnakej práci.</p>
+        <p>Týchto 10 úloh si ľudia objednávajú najčastejšie. Na každej karte vidíte, koľko úloha zvyčajne stojí. Presnú cenu uvidíte pred platbou. Cena úlohy nikdy neprekročí náš odhad nákladov na priame použitie AI pri rovnakej práci.</p>
       </div>
-      <table class="rate-card" aria-labelledby="rate-title" aria-describedby="price-notes">
-        <thead>
-          <tr>
-            <th scope="col">Úloha</th>
-            <th class="unit" scope="col">Bežný rozsah</th>
-            <th scope="col">Víkend<small>Nízka sadzba</small></th>
-            <th scope="col">Expres<small>Vysoká sadzba</small></th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <th scope="row">Preklad</th>
-            <td class="unit">1 strana</td>
-            <td><span class="number">≈ 0,06 €</span></td>
-            <td><span class="number">≈ 0,06 €</span></td>
-          </tr>
-          <tr>
-            <th scope="row">Preklad</th>
-            <td class="unit">10 strán</td>
-            <td><span class="number">≈ 0,07 €</span></td>
-            <td><span class="number">≈ 0,07 €</span></td>
-          </tr>
-          <tr>
-            <th scope="row">Popisy produktov</th>
-            <td class="unit">50 položiek</td>
-            <td><span class="number">≈ 0,07 €</span></td>
-            <td><span class="number">≈ 0,07 €</span></td>
-          </tr>
-          <tr>
-            <th scope="row">Čistenie CSV</th>
-            <td class="unit">súbor s veľkosťou 1 MB</td>
-            <td><span class="number">≈ 0,40 €</span></td>
-            <td><span class="number">≈ 0,60 €</span></td>
-          </tr>
-          <tr>
-            <th scope="row">Malý skript s testami</th>
-            <td class="unit">1 skript</td>
-            <td><span class="number">≈ 0,10 €</span></td>
-            <td><span class="number">≈ 0,10 €</span></td>
-          </tr>
-          <tr>
-            <th scope="row">Rešerš so zdrojmi</th>
-            <td class="unit">1 až 2 strany</td>
-            <td><span class="number">≈ 0,10 €</span></td>
-            <td><span class="number">≈ 0,12 €</span></td>
-          </tr>
-        </tbody>
-      </table>
+      <div class="catalog-grid" aria-describedby="price-notes">
+        <article class="catalog-card" id="task-web">
+          <div class="catalog-preview"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 96" aria-hidden="true"><rect class="pv-line" x="18" y="10" width="124" height="76" rx="3"/><path class="pv-line" d="M18 23h124 M24 17h1 m4 0h1 m4 0h1"/><rect class="pv-soft" x="26" y="30" width="108" height="25" rx="2"/><rect class="pv-ink" x="32" y="35" width="43" height="3" rx="2"/><path class="pv-line" d="M32 44h30"/><rect class="pv-accent" x="107" y="43" width="20" height="7" rx="3"/><rect class="pv-soft" x="26" y="62" width="32" height="16" rx="2"/><rect class="pv-soft" x="64" y="62" width="32" height="16" rx="2"/><rect class="pv-soft" x="102" y="62" width="32" height="16" rx="2"/></svg></div>
+          <h3>Webová stránka</h3>
+          <p class="catalog-unit">1 stránka, 5 sekcií</p>
+          <p class="catalog-gets">Dostanete stránku s návodom na bezplatné zverejnenie.</p>
+          <div class="catalog-prices">
+            <small>Víkend</small>
+            <strong class="number">≈ <data value="2.08">2,08 €</data></strong>
+            <small>expres <data value="3.12">3,12 €</data></small>
+          </div>
+          <a class="text-link" href="mailto:hello@offpeakwork.com?subject=Offpeak%20beta%20%E2%80%93%20Webov%C3%A1%20str%C3%A1nka&amp;body=Vytvor%20str%C3%A1nku%20pre%20%5Bn%C3%A1zov%5D%20s%20piatimi%20sekciami%3A%20%5Bsekcie%5D.%20Pou%C5%BEi%20%5Btexty%20a%20farby%5D.%20Vr%C3%A1%C5%A5%20index.html%2C%20style.css%20a%20n%C3%A1vod%20na%20bezplatn%C3%A9%20zverejnenie%20v%20README.md.">Zadať<span class="visually-hidden"> Webová stránka</span> <span class="arrow" aria-hidden="true">→</span></a>
+        </article>
+        <article class="catalog-card" id="task-web-edit">
+          <div class="catalog-preview"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 96" aria-hidden="true"><rect class="pv-line" x="18" y="10" width="124" height="76" rx="3"/><path class="pv-line" d="M18 23h124 M24 17h1 m4 0h1 m4 0h1"/><rect class="pv-soft" x="26" y="30" width="108" height="25" rx="2"/><rect class="pv-ink" x="32" y="35" width="43" height="3" rx="2"/><path class="pv-line" d="M32 44h30"/><rect class="pv-soft" x="26" y="62" width="32" height="16" rx="2"/><rect class="pv-soft" x="64" y="62" width="32" height="16" rx="2"/><rect class="pv-soft" x="102" y="62" width="32" height="16" rx="2"/><path class="pv-accent" d="M63 61h34v18H63z M65 63v14h30V63z"/><path class="pv-ink" d="m92 65 9-9 3 3-9 9-4 1z"/></svg></div>
+          <h3>Úprava webu</h3>
+          <p class="catalog-unit">1 kolo úprav stránky</p>
+          <p class="catalog-gets">Dostanete upravené súbory stránky.</p>
+          <div class="catalog-prices">
+            <small>Víkend</small>
+            <strong class="number">≈ <data value="1.07">1,07 €</data></strong>
+            <small>expres <data value="1.61">1,61 €</data></small>
+          </div>
+          <a class="text-link" href="mailto:hello@offpeakwork.com?subject=Offpeak%20beta%20%E2%80%93%20%C3%9Aprava%20webu&amp;body=V%20prilo%C5%BEenej%20str%C3%A1nke%20urob%20tieto%20%C3%BApravy%3A%20%5Bzoznam%20zmien%5D.%20Vr%C3%A1%C5%A5%20upraven%C3%A9%20s%C3%BAbory%20index.html%20a%20style.css.">Zadať<span class="visually-hidden"> Úprava webu</span> <span class="arrow" aria-hidden="true">→</span></a>
+        </article>
+        <article class="catalog-card" id="task-tool">
+          <div class="catalog-preview"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 96" aria-hidden="true"><rect class="pv-line" x="54" y="5" width="52" height="86" rx="3"/><path class="pv-line" d="M73 11h14"/><rect class="pv-soft" x="60" y="19" width="40" height="12" rx="2"/><rect class="pv-soft" x="60" y="36" width="40" height="12" rx="2"/><path class="pv-line" d="M65 25h10 M65 42h16 M60 56h40"/><path class="pv-accent" d="M70 62h3v7h4v-7h3v17h-3v-7h-7z M84 62h11v10h-8v4h8v3H84V69h8v-4h-8z"/></svg></div>
+          <h3>Malá aplikácia</h3>
+          <p class="catalog-unit">1 formulár, 1 výpočet</p>
+          <p class="catalog-gets">Dostanete kalkulačku, ktorú otvoríte v prehliadači.</p>
+          <div class="catalog-prices">
+            <small>Víkend</small>
+            <strong class="number">≈ <data value="2.57">2,57 €</data></strong>
+            <small>expres <data value="3.86">3,86 €</data></small>
+          </div>
+          <a class="text-link" href="mailto:hello@offpeakwork.com?subject=Offpeak%20beta%20%E2%80%93%20Mal%C3%A1%20aplik%C3%A1cia&amp;body=Vytvor%20kalkula%C4%8Dku%20pre%20%5B%C3%BA%C4%8Del%5D.%20Z%20pol%C3%AD%20%5Bvstupy%5D%20vypo%C4%8D%C3%ADtaj%20%5Bv%C3%BDsledok%5D%20pod%C4%BEa%20%5Bvzorca%5D.%20Vr%C3%A1%C5%A5%20index.html%2C%20style.css%20a%20app.js.">Zadať<span class="visually-hidden"> Malá aplikácia</span> <span class="arrow" aria-hidden="true">→</span></a>
+        </article>
+        <article class="catalog-card" id="task-copy">
+          <div class="catalog-preview"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 96" aria-hidden="true"><rect class="pv-line" x="44" y="8" width="72" height="80" rx="3"/><rect class="pv-accent-wash" x="51" y="17" width="51" height="13" rx="3"/><rect class="pv-ink" x="56" y="22" width="39" height="3" rx="2"/><path class="pv-line" d="M52 39h55 M52 45h48 M52 51h51 M52 63h54 M52 69h51 M52 75h32"/></svg></div>
+          <h3>Texty na web</h3>
+          <p class="catalog-unit">5 sekcií stránky</p>
+          <p class="catalog-gets">Každá sekcia bude mať nadpis a krátky text.</p>
+          <div class="catalog-prices">
+            <small>Víkend</small>
+            <strong class="number">≈ <data value="0.42">0,42 €</data></strong>
+            <small>expres <data value="0.63">0,63 €</data></small>
+          </div>
+          <a class="text-link" href="mailto:hello@offpeakwork.com?subject=Offpeak%20beta%20%E2%80%93%20Texty%20na%20web&amp;body=Nap%C3%AD%C5%A1%20nadpis%20a%20odsek%20pre%20ka%C5%BEd%C3%BA%20zo%20sekci%C3%AD%20%5Bp%C3%A4%C5%A5%20sekci%C3%AD%5D.%20Vych%C3%A1dzaj%20z%20%5Bpodklady%5D%20a%20p%C3%AD%C5%A1%20pre%20%5B%C4%8Ditatelia%5D.%20Vr%C3%A1%C5%A5%20texty.md.">Zadať<span class="visually-hidden"> Texty na web</span> <span class="arrow" aria-hidden="true">→</span></a>
+        </article>
+        <article class="catalog-card" id="task-products">
+          <div class="catalog-preview"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 96" aria-hidden="true"><rect class="pv-line" x="25" y="9" width="110" height="78" rx="3"/><rect class="pv-soft" x="32" y="16" width="16" height="16" rx="2"/><rect class="pv-ink" x="55" y="18" width="37" height="2" rx="2"/><path class="pv-line" d="M55 26h48"/><rect class="pv-soft" x="32" y="40" width="16" height="16" rx="2"/><rect class="pv-ink" x="55" y="42" width="37" height="2" rx="2"/><path class="pv-line" d="M55 50h48"/><rect class="pv-soft" x="32" y="64" width="16" height="16" rx="2"/><rect class="pv-ink" x="55" y="66" width="37" height="2" rx="2"/><path class="pv-line" d="M55 74h48"/><path class="pv-line" d="M31 36h98 M31 60h98"/><path class="pv-accent" d="M110 17h18v10h-18l-5-5z"/></svg></div>
+          <h3>Popisy produktov</h3>
+          <p class="catalog-unit">10 produktov</p>
+          <p class="catalog-gets">Dostanete tabuľku s krátkym opisom každého produktu.</p>
+          <div class="catalog-prices">
+            <small>Víkend</small>
+            <strong class="number">≈ <data value="0.58">0,58 €</data></strong>
+            <small>expres <data value="0.87">0,87 €</data></small>
+          </div>
+          <a class="text-link" href="mailto:hello@offpeakwork.com?subject=Offpeak%20beta%20%E2%80%93%20Popisy%20produktov&amp;body=Pre%20desa%C5%A5%20produktov%20zo%20zoznamu%20%5Bprodukty%20a%20vlastnosti%5D%20nap%C3%AD%C5%A1%20po%20dve%20vety%20pre%20%5Bkupuj%C3%BAci%5D.%20Vr%C3%A1%C5%A5%20produkty.csv%20so%20st%C4%BApcami%20n%C3%A1zov%20a%20opis.">Zadať<span class="visually-hidden"> Popisy produktov</span> <span class="arrow" aria-hidden="true">→</span></a>
+        </article>
+        <article class="catalog-card" id="task-translate">
+          <div class="catalog-preview"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 96" aria-hidden="true"><rect class="pv-line" x="12" y="17" width="52" height="62" rx="3"/><rect class="pv-line" x="96" y="17" width="52" height="62" rx="3"/><g class="pv-ink"><text x="20" y="33">SK</text><text x="104" y="33">EN</text></g><path class="pv-line" d="M20 42h36 M20 49h32 M20 56h35 M20 63h23 M104 42h35 M104 49h32 M104 56h35 M104 63h25"/><path class="pv-accent" d="M70 46h13v-5l8 7-8 7v-5H70z"/></svg></div>
+          <h3>Preklad</h3>
+          <p class="catalog-unit">1 strana textu</p>
+          <p class="catalog-gets">Dostanete preklad s pôvodným členením na odseky.</p>
+          <div class="catalog-prices">
+            <small>Víkend</small>
+            <strong class="number">≈ <data value="0.80">0,80 €</data></strong>
+            <small>expres <data value="1.20">1,20 €</data></small>
+          </div>
+          <a class="text-link" href="mailto:hello@offpeakwork.com?subject=Offpeak%20beta%20%E2%80%93%20Preklad&amp;body=Prelo%C5%BE%20%5Btext%20alebo%20pr%C3%ADlohu%5D%20z%20jazyka%20%5Bzdrojov%C3%BD%20jazyk%5D%20do%20jazyka%20%5Bcie%C4%BEov%C3%BD%20jazyk%5D.%20Zachovaj%20odseky%20a%20vr%C3%A1%C5%A5%20preklad.docx.">Zadať<span class="visually-hidden"> Preklad</span> <span class="arrow" aria-hidden="true">→</span></a>
+        </article>
+        <article class="catalog-card" id="task-summary">
+          <div class="catalog-preview"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 96" aria-hidden="true"><rect class="pv-line" x="19" y="9" width="47" height="78" rx="3"/><rect class="pv-ink" x="25" y="18" width="26" height="3" rx="2"/><path class="pv-line" d="M25 29h34 M25 35h31 M25 41h34 M25 47h25 M25 56h34 M25 62h32 M25 68h34 M25 74h21 M71 48h11l-4-4 M82 48l-4 4"/><rect class="pv-line" x="88" y="26" width="54" height="44" rx="3"/><g class="pv-accent"><circle cx="97" cy="36" r="2"/><circle cx="97" cy="48" r="2"/><circle cx="97" cy="60" r="2"/></g><path class="pv-line" d="M104 36h29 M104 48h23 M104 60h27"/></svg></div>
+          <h3>Zhrnutie dokumentu</h3>
+          <p class="catalog-unit">1 dokument, 5 bodov</p>
+          <p class="catalog-gets">Dostanete päť hlavných bodov s odkazmi na časti dokumentu.</p>
+          <div class="catalog-prices">
+            <small>Víkend</small>
+            <strong class="number">≈ <data value="0.76">0,76 €</data></strong>
+            <small>expres <data value="1.14">1,14 €</data></small>
+          </div>
+          <a class="text-link" href="mailto:hello@offpeakwork.com?subject=Offpeak%20beta%20%E2%80%93%20Zhrnutie%20dokumentu&amp;body=Zhr%C5%88%20%5Bdokument%5D%20do%20piatich%20bodov%20pre%20%5B%C4%8Ditatelia%5D.%20Pri%20ka%C5%BEdom%20uve%C4%8F%20pr%C3%ADslu%C5%A1n%C3%BA%20%C4%8Das%C5%A5%20dokumentu.%20Vr%C3%A1%C5%A5%20zhrnutie.md.">Zadať<span class="visually-hidden"> Zhrnutie dokumentu</span> <span class="arrow" aria-hidden="true">→</span></a>
+        </article>
+        <article class="catalog-card" id="task-table">
+          <div class="catalog-preview"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 96" aria-hidden="true"><rect class="pv-accent-wash" x="58" y="16" width="40" height="64" rx="0"/><rect class="pv-line" x="18" y="16" width="124" height="64" rx="3"/><path class="pv-line" d="M18 31h124 M18 47h124 M18 63h124 M58 16v64 M98 16v64"/><rect class="pv-ink" x="23" y="22" width="20" height="3" rx="2"/><path class="pv-line" d="M23 39h16 M23 55h21 M23 71h18"/><rect class="pv-ink" x="65" y="22" width="20" height="3" rx="2"/><path class="pv-line" d="M65 39h16 M65 55h21 M65 71h18"/><rect class="pv-ink" x="106" y="22" width="20" height="3" rx="2"/><path class="pv-line" d="M106 39h16 M106 55h21 M106 71h18"/><path class="pv-ink" d="m22 58 116-6v1.5l-116 6z"/></svg></div>
+          <h3>Úprava tabuľky</h3>
+          <p class="catalog-unit">1 tabuľka, 200 riadkov</p>
+          <p class="catalog-gets">Dostanete tabuľku bez duplicitných riadkov a so zjednoteným formátom.</p>
+          <div class="catalog-prices">
+            <small>Víkend</small>
+            <strong class="number">≈ <data value="0.62">0,62 €</data></strong>
+            <small>expres <data value="0.93">0,93 €</data></small>
+          </div>
+          <a class="text-link" href="mailto:hello@offpeakwork.com?subject=Offpeak%20beta%20%E2%80%93%20%C3%9Aprava%20tabu%C4%BEky&amp;body=V%20tabu%C4%BEke%20%5Bs%C3%BAbor%5D%20odstr%C3%A1%C5%88%20duplicity%20pod%C4%BEa%20%5Bzoznam%20st%C4%BApcov%5D.%20Zjedno%C5%A5%20%5Bform%C3%A1t%20d%C3%A1tumov%20alebo%20%C4%8D%C3%ADsel%5D.%20Vr%C3%A1%C5%A5%20s%C3%BAbor%20tabulka.csv.">Zadať<span class="visually-hidden"> Úprava tabuľky</span> <span class="arrow" aria-hidden="true">→</span></a>
+        </article>
+        <article class="catalog-card" id="task-cv">
+          <div class="catalog-preview"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 96" aria-hidden="true"><rect class="pv-line" x="44" y="7" width="72" height="82" rx="3"/><rect class="pv-soft" x="49" y="12" width="17" height="72" rx="2"/><circle class="pv-fill" cx="57.5" cy="25" r="6"/><path class="pv-line" d="M52 39h11 M52 46h9 M52 53h10 M73 30h25 M73 43h34 M73 49h32 M73 55h22 M73 67h34 M73 73h27"/><rect class="pv-accent" x="73" y="19" width="32" height="4" rx="2"/></svg></div>
+          <h3>Životopis a list</h3>
+          <p class="catalog-unit">1 životopis, 1 list</p>
+          <p class="catalog-gets">Dostanete životopis a motivačný list pre vybranú pozíciu.</p>
+          <div class="catalog-prices">
+            <small>Víkend</small>
+            <strong class="number">≈ <data value="0.62">0,62 €</data></strong>
+            <small>expres <data value="0.93">0,93 €</data></small>
+          </div>
+          <a class="text-link" href="mailto:hello@offpeakwork.com?subject=Offpeak%20beta%20%E2%80%93%20%C5%BDivotopis%20a%20list&amp;body=Z%20podkladov%20%5Bsk%C3%BAsenosti%20a%20vzdelanie%5D%20priprav%20%C5%BEivotopis%20a%20motiva%C4%8Dn%C3%BD%20list%20na%20poz%C3%ADciu%20%5Bponuka%20pr%C3%A1ce%5D.%20Vr%C3%A1%C5%A5%20zivotopis.docx%20a%20list.docx.">Zadať<span class="visually-hidden"> Životopis a list</span> <span class="arrow" aria-hidden="true">→</span></a>
+        </article>
+        <article class="catalog-card" id="task-research">
+          <div class="catalog-preview"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 96" aria-hidden="true"><rect class="pv-line" x="17" y="15" width="126" height="66" rx="3"/><path class="pv-line" d="M17 31h126 M17 48h126 M17 65h126 M68 15v66 M94 15v66 M120 15v66"/><rect class="pv-ink" x="25" y="21" width="30" height="3" rx="2"/><path class="pv-line" d="M25 40h29 M35 57h22 M25 73h32 M76 39l3 3 6-7 M102 39l3 3 6-7 M76 56l3 3 6-7 M102 56l3 3 6-7 M126 56l3 3 6-7 M102 73l3 3 6-7"/><path class="pv-accent" d="m26 50 2 4 4 .6-3 3 .7 4.2-3.7-2-3.7 2 .7-4.2-3-3 4-.6z"/></svg></div>
+          <h3>Porovnanie ponúk</h3>
+          <p class="catalog-unit">3 ponuky, 1 tabuľka</p>
+          <p class="catalog-gets">Dostanete porovnávaciu tabuľku so zdrojmi a zdôvodneným výberom.</p>
+          <div class="catalog-prices">
+            <small>Víkend</small>
+            <strong class="number">≈ <data value="2.38">2,38 €</data></strong>
+            <small>expres <data value="3.57">3,57 €</data></small>
+          </div>
+          <a class="text-link" href="mailto:hello@offpeakwork.com?subject=Offpeak%20beta%20%E2%80%93%20Porovnanie%20pon%C3%BAk&amp;body=Porovnaj%20%5Btri%20ponuky%5D%20pod%C4%BEa%20%5Bkrit%C3%A9ri%C3%A1%5D.%20Uve%C4%8F%20zdroje%20a%20vysvetli%20v%C3%BDber%20pre%20%5Bpotreba%5D.%20Vr%C3%A1%C5%A5%20porovnanie.md%20s%20tabu%C4%BEkou.">Zadať<span class="visually-hidden"> Porovnanie ponúk</span> <span class="arrow" aria-hidden="true">→</span></a>
+        </article>
+      </div>
       <ol class="footnote" id="price-notes">
-        <li>Odhady pre bežné rozsahy: preložená strana má asi 2 kB textu, popis produktu asi 0,4 kB. Presnú cenu uvidíte pred platbou.</li>
-        <li>Expres stojí najviac o polovicu viac, no nikdy nie nad rovnakým stropom. Pri niektorých malých prácach sú preto obe ceny rovnaké.</li>
+        <li>Odhad platí pre bežný rozsah uvedený pri úlohe. Presnú cenu uvidíte pred platbou.</li>
+        <li>Pri exprese je príplatok najviac 50 % so zaokrúhlením na centy. Cena neprekročí náš odhad nákladov na rovnakú prácu cez API.</li>
         <li>Úlohu môžete zaplatiť zo zostatku alebo kartou. Na platbu kartou sa vzťahuje minimálna suma. Suma nad cenu úlohy vám zostane ako kredit.</li>
       </ol>
+      <!-- /catalog:pricing -->
     </section>
+    <!-- catalog:web-steps -->
+    <section class="section" id="web-steps" aria-labelledby="web-steps-title">
+      <h2 id="web-steps-title">Web krok za krokom</h2>
+      <div class="steps-layout">
+        <ol class="web-steps" role="list">
+          <li>
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 96" aria-hidden="true"><rect class="pv-line" x="44" y="8" width="72" height="80" rx="3"/><rect class="pv-accent-wash" x="51" y="17" width="51" height="13" rx="3"/><rect class="pv-ink" x="56" y="22" width="39" height="3" rx="2"/><path class="pv-line" d="M52 39h55 M52 45h48 M52 51h51 M52 63h54 M52 69h51 M52 75h32"/></svg>
+            <h3>1. Texty na web</h3>
+            <div class="step-details">
+              <p>Napíšete pár viet o tom, čo ponúkate a komu.</p>
+              <p>Dostanete nadpis a krátky odsek pre každú z piatich častí stránky.</p>
+              <p class="step-prices">
+                <strong>Víkend ≈ <data value="0.42">0,42 €</data></strong>
+                <span>Priebežný súčet ≈ <data value="0.42">0,42 €</data></span>
+              </p>
+            </div>
+          </li>
+          <li>
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 96" aria-hidden="true"><rect class="pv-line" x="18" y="10" width="124" height="76" rx="3"/><path class="pv-line" d="M18 23h124 M24 17h1 m4 0h1 m4 0h1"/><rect class="pv-soft" x="26" y="30" width="108" height="25" rx="2"/><rect class="pv-ink" x="32" y="35" width="43" height="3" rx="2"/><path class="pv-line" d="M32 44h30"/><rect class="pv-accent" x="107" y="43" width="20" height="7" rx="3"/><rect class="pv-soft" x="26" y="62" width="32" height="16" rx="2"/><rect class="pv-soft" x="64" y="62" width="32" height="16" rx="2"/><rect class="pv-soft" x="102" y="62" width="32" height="16" rx="2"/></svg>
+            <h3>2. Webová stránka</h3>
+            <div class="step-details">
+              <p>Priložíte texty z prvého kroku a napíšete, aké farby chcete použiť.</p>
+              <p>Dostanete jednostránkový web, ktorý si otvoríte v prehliadači.</p>
+              <p class="step-prices">
+                <strong>Víkend ≈ <data value="2.08">2,08 €</data></strong>
+                <span>Priebežný súčet ≈ <data value="2.50">2,50 €</data></span>
+              </p>
+            </div>
+          </li>
+          <li>
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 96" aria-hidden="true"><rect class="pv-line" x="18" y="10" width="124" height="76" rx="3"/><path class="pv-line" d="M18 23h124 M24 17h1 m4 0h1 m4 0h1"/><rect class="pv-soft" x="26" y="30" width="108" height="25" rx="2"/><rect class="pv-ink" x="32" y="35" width="43" height="3" rx="2"/><path class="pv-line" d="M32 44h30"/><rect class="pv-soft" x="26" y="62" width="32" height="16" rx="2"/><rect class="pv-soft" x="64" y="62" width="32" height="16" rx="2"/><rect class="pv-soft" x="102" y="62" width="32" height="16" rx="2"/><path class="pv-accent" d="M63 61h34v18H63z M65 63v14h30V63z"/><path class="pv-ink" d="m92 65 9-9 3 3-9 9-4 1z"/></svg>
+            <h3>3. Doladenie</h3>
+            <div class="step-details">
+              <p>Priložíte aktuálne súbory stránky v každom z dvoch kôl úprav. Každé kolo je jedna objednávka a môže zahŕňať viac zmien, napríklad pridať recenzie, zmeniť farby a doplniť telefónne číslo.</p>
+              <p>Dostanete upravené súbory stránky po každom kole.</p>
+              <p class="step-prices">
+                <strong>Víkend ≈ 2 × <data value="1.07">1,07 €</data> = <data value="2.14">2,14 €</data></strong>
+                <span>Priebežný súčet ≈ <data value="4.64">4,64 €</data></span>
+              </p>
+            </div>
+          </li>
+        </ol>
+        <aside class="steps-summary" aria-labelledby="steps-total">
+          <h3 id="steps-total">Spolu ≈ <data value="4.64">4,64 €</data></h3>
+          <div class="steps-comparison">
+            <p>Webdizajnér: zvyčajne stovky eur</p>
+            <p>Predplatné AI asistenta: približne 20 € mesačne</p>
+          </div>
+          <p>Doména a hosting nie sú v cene. K webu dostanete návod na bezplatné zverejnenie.</p>
+          <a class="button" href="mailto:hello@offpeakwork.com?subject=Offpeak%20beta%20%E2%80%93%20Texty%20na%20web&amp;body=Nap%C3%AD%C5%A1%20nadpis%20a%20odsek%20pre%20ka%C5%BEd%C3%BA%20zo%20sekci%C3%AD%20%5Bp%C3%A4%C5%A5%20sekci%C3%AD%5D.%20Vych%C3%A1dzaj%20z%20%5Bpodklady%5D%20a%20p%C3%AD%C5%A1%20pre%20%5B%C4%8Ditatelia%5D.%20Vr%C3%A1%C5%A5%20texty.md.">Začať textami na web <span class="arrow" aria-hidden="true">→</span></a>
+        </aside>
+      </div>
+    </section>
+    <!-- /catalog:web-steps -->
     <section class="section" id="how-it-works" aria-labelledby="route-title">
       <h2 id="route-title">Od zadania po doručenie</h2>
       <ol class="route" id="buyers" role="list">
