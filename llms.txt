@@ -2,6 +2,8 @@
 
 Send a small digital job and get checked files back. Sellers run the Offpeak agent on their own computers, using their own tools in an isolated workspace. The result is checked against your brief, by a different model when one is available. We scan outgoing text files for exposed access keys. We e-mail you a link to download the finished files. Use the same e-mail to report a problem.
 
+Free AI tools often have usage limits. You give the tool instructions and check the files yourself. On Offpeak, a seller’s agent prepares the files using models also available in paid AI plans. The files are checked against your brief before delivery. For most catalogue jobs, the estimated price is under €1. You don’t need a subscription.
+
 ## Tariffs
 
 The low tariff runs every night from 22:00 to 06:00 and all weekend, from Friday 18:00 to Monday 06:00. Express scheduling is available on request. You pay for the result. The job price is capped at our estimated cost of using AI for the same work.
