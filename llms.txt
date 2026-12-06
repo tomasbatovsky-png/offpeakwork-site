@@ -7,16 +7,16 @@ Send a small digital job and get checked files back. Sellers run the Offpeak age
 The low tariff runs every night from 22:00 to 06:00 and all weekend, from Friday 18:00 to Monday 06:00. Express scheduling is available on request. You pay for the result. The job price is capped at our estimated cost of using AI for the same work.
 
 <!-- catalog:pricing -->
-- One-page website (1 page, 5 sections) — weekend ≈ €2.08, express ≈ €3.12.
-- Website change (1 round of page edits) — weekend ≈ €1.07, express ≈ €1.61.
-- Small web app (1 form, 1 calculation) — weekend ≈ €2.57, express ≈ €3.86.
-- Website copy (5 page sections) — weekend ≈ €0.42, express ≈ €0.63.
-- Product descriptions (10 products) — weekend ≈ €0.58, express ≈ €0.87.
-- Translation (1 page of text) — weekend ≈ €0.80, express ≈ €1.20.
-- Document summary (1 document, 5 points) — weekend ≈ €0.76, express ≈ €1.14.
-- Spreadsheet cleanup (1 table, 200 rows) — weekend ≈ €0.62, express ≈ €0.93.
-- CV and cover letter (1 CV, 1 letter) — weekend ≈ €0.62, express ≈ €0.93.
-- Comparison research (3 offers, 1 table) — weekend ≈ €2.38, express ≈ €3.57.
+- One-page website (1 page, 5 sections) — weekend ≈ €0.36, express ≈ €0.54.
+- Website change (1 round of page edits) — weekend ≈ €0.36, express ≈ €0.54.
+- Small web app (1 form, 1 calculation) — weekend ≈ €1.18, express ≈ €1.77.
+- Website copy (5 page sections) — weekend ≈ €0.60, express ≈ €0.90.
+- Product descriptions (10 products) — weekend ≈ €0.41, express ≈ €0.62.
+- Translation (1 page of text) — weekend ≈ €0.29, express ≈ €0.44.
+- Document summary (1 document, 5 points) — weekend ≈ €0.37, express ≈ €0.56.
+- Spreadsheet cleanup (1 table, 200 rows) — weekend ≈ €0.43, express ≈ €0.65.
+- CV and cover letter (1 CV, 1 letter) — weekend ≈ €0.27, express ≈ €0.41.
+- Comparison research (3 offers, 1 table) — weekend ≈ €1.46, express ≈ €2.19.
 <!-- /catalog:pricing -->
 
 <!-- catalog:notes -->
